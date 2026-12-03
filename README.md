@@ -101,6 +101,8 @@ The Python preprocessing produces exactly the same 173-column design matrices as
 
 Six-person course team. I built and optimised the prediction model with one teammate, and presented the final design and conclusions. The other four teammates covered background research, dataset preprocessing, results and next steps. The Python port, parity tests and this write-up were added afterwards.
 
+**How I used AI during the project.** I used Claude as a working tool throughout: to troubleshoot the R code, to go through the data files, and to work through the results of all 226 candidate models when choosing the final blend.
+
 ## Repository layout
 
 ```
@@ -114,7 +116,7 @@ data/                    data notes and synthetic example records
 
 ## Tools
 
-R · LightGBM · Python · pandas · NumPy · SciPy · pytest. Developed with help from an AI assistant (Claude) for code review, testing and documentation.
+R · LightGBM · Python · pandas · NumPy · SciPy · pytest. Claude was used during the course project (see above) and again for this portfolio version (Python port, tests and documentation). All results were rerun and checked.
 
 ## References
 
