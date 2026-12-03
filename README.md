@@ -101,6 +101,8 @@ The Python preprocessing produces exactly the same 173-column design matrices as
 
 Six-person course team. I built and optimised the prediction model with one teammate, and presented the final design and conclusions. The other four teammates covered background research, dataset preprocessing, results and next steps. The Python port, parity tests and this write-up were added afterwards.
 
+**Team 7:** Sanad Badawi, Michelle Fong, Henri Kim Godbout, U-Ju Jang, Harjaap Parmar and Nitin Ramachandran.
+
 **How I used AI during the project.** I used AI coding assistants (mainly Claude, also ChatGPT) throughout: to write and debug the R code, to go through the data files, and to test and compare 226 model variants faster when choosing the final blend.
 
 ## Repository layout
